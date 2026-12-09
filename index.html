@@ -43,8 +43,8 @@ nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}nav a{text-decoration:no
 .notas summary{cursor:pointer;font-size:13px;color:var(--soft);margin-top:14px}.notas pre{white-space:pre-wrap;font-size:12px;background:var(--bg);padding:10px;border-radius:8px}
 footer{color:var(--soft);font-size:12.5px;text-align:center}
 </style></head><body><div class="wrap">
-<div class="top"><div><h1>Panel de la fábrica</h1><p class="sub">49 de 111 pasos hechos (44%) · actualizado 09/12/2026 03:22</p></div>
-<div class="estado"><span class="pill wait">Esperando cuota hasta Wed 06:50</span><span class="pill">uso de Claude: 5 h 100% · semana 17%</span></div></div>
+<div class="top"><div><h1>Panel de la fábrica</h1><p class="sub">49 de 111 pasos hechos (44%) · actualizado 09/12/2026 06:50</p></div>
+<div class="estado"><span class="pill run">En marcha</span><span class="pill">uso de Claude: 5 h 3% · semana 17%</span></div></div>
 <div class="grid2">
   <div class="box"><h3>Te toca a ti</h3><p class="sub" style="font-size:13px;margin:0 0 4px">Pasos que la fábrica no puede hacer sin ti. Responde en la issue y quita la etiqueta <code>necesita-operador</code>.</p><h4>previa · 2</h4><ul class="dudas"><li><a href="https://github.com/AnderrAlda/previa/issues/37">#37</a> dominio para los enlaces universales de perfil</li><li><a href="https://github.com/AnderrAlda/previa/issues/61">#61</a> flujos de Maestro en Android e iOS en CI</li></ul><h4>euskera-app · 12</h4><ul class="dudas"><li><a href="https://github.com/AnderrAlda/euskera-app/issues/14">#14</a> audio direccionado por contenido con el filtro del ADR 0004</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/15">#15</a> VM desechable en la UE para generar el audio en CI</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/18">#18</a> aplicar la propuesta elegida</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/51">#51</a> inicio de sesión con Apple y Google</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/52">#52</a> proyecto real en la UE y cierre del ADR 0002</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/67">#67</a> llamada con un personaje</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/70">#70</a> avisos push sociales y de liga</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/71">#71</a> correo semanal</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/73">#73</a> planes, paywall, prueba gratuita y plan familiar</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/74">#74</a> anuncios y recompensa por anuncio</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/86">#86</a> modo concentración</li><li><a href="https://github.com/AnderrAlda/euskera-app/issues/90">#90</a> builds de tienda y publicación</li></ul></div>
   <div class="box"><h3>Qué hace en cada turno</h3><ol class="flujo"><li><b>Situarse</b><span>Lee sus notas de traspaso, el <code>git log</code> y el comando de verificación. Sin volver a explorar el proyecto.</span></li><li><b>Elegir</b><span>Primero rescata un turno cortado o un PR abierto. Si no, crea <code>docs/SPEC.md</code> la primera vez, y después coge el siguiente paso del roadmap con sus dependencias hechas.</span></li><li><b>Contrato</b><span>Convierte el «Se ve» del paso en criterios de aceptación comprobables y lo parte en tareas pequeñas.</span></li><li><b>Construir</b><span>Test que falla, código mínimo que lo pasa, commit. Una tarea cada vez (skills de Osmani).</span></li><li><b>Verificar</b><span>Tests, typecheck, lint y la app en el navegador, con captura.</span></li><li><b>Revisar</b><span>Simplifica el diff y un revisor Sonnet escéptico juzga cada criterio.</span></li><li><b>Mergear</b><span>PR con <code>Closes #N</code>, espera la CI y squash a <code>main</code>. Apunta el turno y deja notas.</span></li></ol></div>
@@ -59,7 +59,7 @@ footer{color:var(--soft);font-size:12.5px;text-align:center}
 <section class="proyecto" id="previa">
   <header class="phead">
     <div><h2><a href="https://github.com/AnderrAlda/previa">previa</a></h2><p class="desc">La noche de tu ciudad: check-ins, notas de sitios y rutas con tu gente.</p></div>
-    <div class="ahora"><span class="dot idle"></span>Entre turnos</div>
+    <div class="ahora"><span class="dot run"></span>Trabajando ahora</div>
   </header>
   <div class="prog"><div class="bar"><span style="width:96%"></span></div><b>96%</b><span>27 de 28 pasos</span></div>
   <p class="resumen"><span class="pill ok">27 hecho</span> · <span class="pill next">1 siguiente</span></p>
@@ -105,7 +105,7 @@ footer{color:var(--soft);font-size:12.5px;text-align:center}
 <section class="proyecto" id="euskera-app">
   <header class="phead">
     <div><h2><a href="https://github.com/AnderrAlda/euskera-app">euskera-app</a></h2><p class="desc">Aprender euskera desde castellano en ratos cortos, con alma vasca.</p></div>
-    <div class="ahora"><span class="dot idle"></span>Entre turnos</div>
+    <div class="ahora"><span class="dot run"></span>Trabajando ahora</div>
   </header>
   <div class="prog"><div class="bar"><span style="width:27%"></span></div><b>27%</b><span>22 de 83 pasos</span></div>
   <p class="resumen"><span class="pill ok">22 hecho</span> · <span class="pill next">8 siguiente</span> · <span class="pill wait">41 pendiente</span> · <span class="pill you">12 te toca</span></p>
